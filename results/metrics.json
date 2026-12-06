@@ -1,0 +1,89 @@
+{
+  "baseline": {
+    "0": {
+      "mAP50": 87.79,
+      "mAP75": 72.24,
+      "mAP50_95": 63.7,
+      "P": 88.33,
+      "R": 83.13,
+      "split": "val",
+      "weight": "runs/abl_base_s0/weights/best.pt"
+    },
+    "1": {
+      "mAP50": 87.93,
+      "mAP75": 71.25,
+      "mAP50_95": 63.83,
+      "P": 88.79,
+      "R": 82.55,
+      "split": "val",
+      "weight": "runs/abl_base_s1/weights/best.pt"
+    },
+    "2": {
+      "mAP50": 87.25,
+      "mAP75": 70.96,
+      "mAP50_95": 63.53,
+      "P": 89.67,
+      "R": 81.51,
+      "split": "val",
+      "weight": "runs/abl_base_s2/weights/best.pt"
+    }
+  },
+  "dynamicconv": {
+    "0": {
+      "mAP50": 88.15,
+      "mAP75": 70.71,
+      "mAP50_95": 63.66,
+      "P": 87.61,
+      "R": 83.82,
+      "split": "val",
+      "weight": "runs/abl_dy_s0/weights/best.pt"
+    },
+    "1": {
+      "mAP50": 88.31,
+      "mAP75": 70.46,
+      "mAP50_95": 64.41,
+      "P": 89.23,
+      "R": 82.25,
+      "split": "val",
+      "weight": "runs/abl_dy_s1/weights/best.pt"
+    },
+    "2": {
+      "mAP50": 89.2,
+      "mAP75": 70.69,
+      "mAP50_95": 64.13,
+      "P": 88.59,
+      "R": 85.09,
+      "split": "val",
+      "weight": "runs/abl_dy_s2/weights/best.pt"
+    }
+  },
+  "full": {
+    "0": {
+      "mAP50": 87.37,
+      "mAP75": 71.33,
+      "mAP50_95": 61.83,
+      "P": 90.38,
+      "R": 80.84,
+      "split": "val",
+      "weight": "runs/abl_full_s0/weights/best.pt"
+    },
+    "1": {
+      "mAP50": 85.89,
+      "mAP75": 69.13,
+      "mAP50_95": 60.67,
+      "P": 85.48,
+      "R": 79.62,
+      "split": "val",
+      "weight": "runs/abl_full_s1/weights/best.pt"
+    },
+    "2": {
+      "mAP50": 87.46,
+      "mAP75": 69.88,
+      "mAP50_95": 61.91,
+      "P": 90.74,
+      "R": 80.9,
+      "split": "val",
+      "weight": "runs/abl_full_s2/weights/best.pt"
+    }
+  }
+}
